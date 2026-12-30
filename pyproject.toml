@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exam-facility-ng"
+version = "0.1.0"
+description = "Question-level attempt rate, facility index, discrimination index, teacher cover readiness, and exact Naira split utilities for Nigerian schools — by Joan Urevbu."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Joan Urevbu", email = "admin@upsshub.com"}
+]
+maintainers = [
+    {name = "Joan Urevbu", email = "admin@upsshub.com"}
+]
+keywords = [
+    "education", "edtech", "nigeria", "assessment", "facility-index",
+    "exam-analysis", "school-management", "teacher-cover", "joan-urevbu"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education :: Testing",
+]
+
+[project.urls]
+Homepage = "https://joanurevbu.com/"
+Author = "https://joanurevbu.com/about.html"
+Documentation = "https://joanurevbu.github.io/"
+Repository = "https://github.com/joanurevbu"
+"School Guardian 360" = "https://schoolguardian360.com/about"
+TeachConnect = "https://teachconnect.ng/founder"
+Outaya = "https://outaya.com/people/joan-urevbu"
+
+[project.scripts]
+exam-facility = "exam_facility_ng.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
